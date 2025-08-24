@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Playwright browser data
+chrome_user_data/
+
+# Output files
+*.json
+*.png
+
+# IDE settings (optional but good practice)
+.vscode/
+.idea/  
